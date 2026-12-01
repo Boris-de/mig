@@ -4,6 +4,6 @@
   "license": "BSD-3-Clause",
   "require-dev": {
     "yoast/phpunit-polyfills": "^4.0",
-    "vimeo/psalm": "^6.1"
+    "vimeo/psalm": "^7.23"
   }
 }
